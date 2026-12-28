@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="323" viewBox="0 0 960 323" role="img" aria-labelledby="title desc">
+<title id="title">Kalibracja mediany po dobie bez odnalezienia</title>
+<desc id="desc">W pierwszej próbie do mediany wersji 2.0 mieściło się 38,2% odnalezień. W nowej próbie odsetek wyniósł 58,6% dla wersji 2.0 oraz 69,5% dla wersji 2.1.</desc>
+<rect width="960" height="323" fill="#f8f7f2" rx="8"/>
+<g font-family="Arial, Helvetica, sans-serif" fill="#16202b">
+<text x="26" y="37" font-size="23" font-weight="700">Jaki odsetek odnalezień mieści się do prognozowanej mediany?</text>
+<text x="26" y="64" fill="#55606c" font-size="16">Po jednej dobie bez odnalezienia  ·  Wynik ważony i 95% przedział niepewności</text>
+<rect x="14" y="150" width="932" height="111" fill="#ebf2fc" rx="6"/>
+<path d="M270.0 99V261" stroke="#cacfd5" stroke-width="1" stroke-dasharray="4 4"/><text x="270.0" y="91" text-anchor="middle" fill="#435062" font-size="14">0%</text>
+<path d="M383.5 99V261" stroke="#cacfd5" stroke-width="1" stroke-dasharray="4 4"/><text x="383.5" y="91" text-anchor="middle" fill="#435062" font-size="14">25%</text>
+<path d="M497.0 99V261" stroke="#182e49" stroke-width="2" stroke-dasharray="4 4"/><text x="497.0" y="91" text-anchor="middle" fill="#435062" font-size="14">Cel 50%</text>
+<path d="M610.5 99V261" stroke="#cacfd5" stroke-width="1" stroke-dasharray="4 4"/><text x="610.5" y="91" text-anchor="middle" fill="#435062" font-size="14">75%</text>
+<path d="M724.0 99V261" stroke="#cacfd5" stroke-width="1" stroke-dasharray="4 4"/><text x="724.0" y="91" text-anchor="middle" fill="#435062" font-size="14">100%</text>
+<text x="27" y="128" font-size="19" font-weight="700" fill="#1757ac">2.0</text>
+<text x="72" y="127" font-size="16">Pierwszy test · n=77</text>
+<path d="M391.672 122H488.374 M391.672 116v12 M488.374 116v12" fill="none" stroke="#1757ac" stroke-width="3"/>
+<circle cx="443.428" cy="122" r="8" fill="#1757ac" stroke="white" stroke-width="2"/>
+<text x="749" y="127" font-size="18" font-weight="700" fill="#1757ac">38,2%</text>
+<text x="812" y="127" font-size="16">[26,8–48,1%]</text>
+<text x="27" y="183" font-size="19" font-weight="700" fill="#1757ac">2.0</text>
+<text x="72" y="182" font-size="16">Nowy test · n=106</text>
+<path d="M487.012 177H585.076 M487.012 171v12 M585.076 171v12" fill="none" stroke="#1757ac" stroke-width="3"/>
+<circle cx="536.044" cy="177" r="8" fill="#1757ac" stroke="white" stroke-width="2"/>
+<text x="749" y="182" font-size="18" font-weight="700" fill="#1757ac">58,6%</text>
+<text x="812" y="182" font-size="16">[47,8–69,4%]</text>
+<text x="27" y="238" font-size="19" font-weight="700" fill="#684290">2.1</text>
+<text x="72" y="237" font-size="16">Nowy test · n=106</text>
+<path d="M535.5899999999999 232H631.384 M535.5899999999999 226v12 M631.384 226v12" fill="none" stroke="#684290" stroke-width="3"/>
+<circle cx="585.53" cy="232" r="8" fill="#684290" stroke="white" stroke-width="2"/>
+<text x="749" y="237" font-size="18" font-weight="700" fill="#684290">69,5%</text>
+<text x="812" y="237" font-size="16">[58,5–79,6%]</text>
+<text x="26" y="298" font-size="15" fill="#435062">Punkt oznacza wynik. Przedziały wyznaczono przez wielokrotne losowanie całych rzek.</text></g></svg>
